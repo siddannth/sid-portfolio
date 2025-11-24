@@ -4,7 +4,7 @@ A modern, dark-themed portfolio website built with Next.js 15, TypeScript, Tailw
 
 ## Features
 
-- 🎨 **Modern Dark Theme** - Elegant dark design with gold accents
+- 🎨 **Modern Dark Theme** - Elegant dark design with classic black and white contrast
 - ✨ **Smooth Animations** - Framer Motion for page transitions and scroll effects
 - 📱 **Fully Responsive** - Works on all devices
 - 🚀 **Optimized Performance** - Built with Next.js App Router
